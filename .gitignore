@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+
+# macOS
+.DS_Store
+
+# VS Code Settings (optional)
+.vscode/
+
+# Data files (optional)
+data/processed/
